@@ -1,0 +1,7 @@
+services:
+  cdwaste-info-page:
+    build: .
+    container_name: cdwaste-info-page
+    ports:
+      - "8080:80"
+    restart: unless-stopped

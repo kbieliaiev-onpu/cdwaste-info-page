@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Інформація про проєкт, наукові публікації та річні звіти.">
+  <title>Інформаційний портал</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+      <nav id="main-nav" class="main-nav" aria-label="Головна навігація">
+        <a href="#info" data-page="info">Про нас</a>
+        <a href="#publications" data-page="publications">Публікації</a>
+        <a href="#reports" data-page="reports">Річні звіти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="info" class="page" aria-labelledby="info-title">
+      <div class="eyebrow">Наша діяльність</div>
+      <h1 id="info-title">Про нас</h1>
+      <div id="about-content" class="prose panel" aria-live="polite">
+        <p class="muted">Завантаження інформації…</p>
+      </div>
+    </section>
+
+    <section id="publications" class="page" aria-labelledby="publications-title" hidden>
+      <div class="eyebrow">Наука та дослідження</div>
+      <h1 id="publications-title">Публікації</h1>
+      <p class="page-intro">Наукові праці та інші публікації команди.</p>
+      <div id="publications-list" class="publication-list" aria-live="polite"></div>
+    </section>
+
+    <section id="reports" class="page" aria-labelledby="reports-title" hidden>
+      <div class="eyebrow">Результати та звітність</div>
+      <h1 id="reports-title">Річні звіти</h1>
+      <p class="page-intro">Оберіть рік, щоб переглянути або завантажити річний звіт.</p>
+      <div class="report-layout panel">
+        <div class="report-controls">
+          <label for="report-year">Оберіть рік звіту</label>
+          <select id="report-year">
+            <option value="">Оберіть рік</option>
+          </select>
+        </div>
+        <article id="report-viewer" class="report-viewer" aria-live="polite">
+          <div class="empty-state">
+            <span class="empty-icon">▤</span>
+            <h2>Оберіть рік</h2>
+            <p>Тут з’явиться вибраний звіт.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <div id="load-error" class="error-message" role="alert" hidden></div>
+  </main>
+</body>
+</html>
